@@ -41,6 +41,7 @@ Flask is a lightweight, modular, extensible, popular microframework for python.
 [Official tutorial](http://flask.pocoo.org/docs/1.0/tutorial/)  | [Lynda tutorial](https://www.lynda.com/Flask-tutorials/Learning-Flask/521231-2.html?org=lacountylibrary.org)
 
 ### [Django](https://www.djangoproject.com/)
+(warning: this framework is a little too complicated for beginners)
 Django is a free open-source full-stack Python framework. It tries to include all of the necessary features by default as opposed to offering them as separate libraries. 
 [Docs](https://docs.djangoproject.com/en/2.1/) | [offical tutorial](https://docs.djangoproject.com/en/2.1/intro/tutorial01/) 
 
