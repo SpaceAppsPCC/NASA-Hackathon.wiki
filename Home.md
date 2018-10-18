@@ -47,6 +47,7 @@ The home of the U.S. Government’s open data
 * [Tutorial - Learn Python in 10 minutes](https://www.stavros.io/tutorials/python/)
 * [Python Basics](https://www.astro.ufl.edu/~warner/prog/python.html): a brutally straightforward list of python basic syntaxes
 * [Python cheat sheet](https://perso.limsi.fr/pointal/_media/python:cours:mementopython3-english.pdf): very informational, actually too informational
+  - [Another version](https://github.com/ehmatthes/pcc/releases/download/v1.0.0/beginners_python_cheat_sheet_pcc.pdf) | [More](https://ehmatthes.github.io/pcc/cheatsheets/README.html)
 
 
 ## Python Powered Backend
