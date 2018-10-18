@@ -2,6 +2,11 @@ Welcome to the NASA-Hackathon wiki!
 # APIs
 ## Launch Info
 * https://launchlibrary.net/docs/1.4/api.html
+
+* https://en.wikipedia.org/wiki/List_of_orbital_launch_systems
+
+A Wiki page for all of the rockets that have been launched. Parsing this could be a little tricky since some rockets have very detailed wiki pages while other do not. 
+
 ## Weather Info
 * https://ccmc.gsfc.nasa.gov/donki/
 
