@@ -27,10 +27,3 @@ BreezoMeter API - Real-time, history and forecast air quality data alongside our
 
 The home of the U.S. Government’s open data
 
-* https://pm25.lass-net.org/ 
-
-PM2.5 OPEN DATA PORTAL
-
-* https://breezometer.com/air-quality-api/ 
-
-BreezoMeter API. Real-time, history and forecast air quality data alongside our heat maps, widget and pollen data. Register for an API key and start exploring our data.
