@@ -32,3 +32,23 @@ BreezoMeter API - Real-time, history and forecast air quality data alongside our
 
 The home of the U.S. Government’s open data
 
+
+# Frameworks
+
+## Python Powered Backend
+### [Flask](http://flask.pocoo.org/docs/1.0/)
+Flask is a lightweight, modular, extensible, popular microframework for python. 
+[Official tutorial](http://flask.pocoo.org/docs/1.0/tutorial/)  | [Lynda tutorial](https://www.lynda.com/Flask-tutorials/Learning-Flask/521231-2.html?org=lacountylibrary.org)
+
+### [Django](https://www.djangoproject.com/)
+Django is a free open-source full-stack Python framework. It tries to include all of the necessary features by default as opposed to offering them as separate libraries. 
+[Docs](https://docs.djangoproject.com/en/2.1/) | [offical tutorial](https://docs.djangoproject.com/en/2.1/intro/tutorial01/) 
+
+## Frontend
+### [Bootstrap](https://getbootstrap.com/)
+Build responsive, mobile-first projects on the web with the world's most popular front-end component library.
+
+
+
+
+
