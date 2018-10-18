@@ -1,4 +1,10 @@
 Welcome to the NASA-Hackathon wiki!
+
+# Basics
+
+* Our project: [Do YOU Know When the Next Rocket Launch Is?](https://2018.spaceappschallenge.org/challenges/can-you-build/when-next-rocket-launch/details)
+* Goal: creating a webapp powered by python to find out info on oncoming rocket launches. Besides basic info about the rocket launch, we will also show weather forecast, air quality info, and even an prediction of whether the rocket launch will be successful or not. 
+
 # APIs
 ## Launch Info
 * https://launchlibrary.net/docs/1.4/api.html
@@ -33,23 +39,25 @@ BreezoMeter API - Real-time, history and forecast air quality data alongside our
 The home of the U.S. Government’s open data
 
 
-# Frameworks
+# Frameworks / Language
+
+## Python
+
+* [Official tutorial](https://docs.python.org/3/tutorial/)
+* [Tutorial - Learn Python in 10 minutes](https://www.stavros.io/tutorials/python/)
+* [Python Basics](https://www.astro.ufl.edu/~warner/prog/python.html): a brutally straightforward list of python basic syntaxes
+
 
 ## Python Powered Backend
 ### [Flask](http://flask.pocoo.org/docs/1.0/)
 Flask is a lightweight, modular, extensible, popular microframework for python. 
-[Official tutorial](http://flask.pocoo.org/docs/1.0/tutorial/)  | [Lynda tutorial](https://www.lynda.com/Flask-tutorials/Learning-Flask/521231-2.html?org=lacountylibrary.org)
+[Official tutorial](http://flask.pocoo.org/docs/1.0/tutorial/)  | [Lynda tutorial](https://www.lynda.com/Flask-tutorials/Learning-Flask/521231-2.html?org=lacountylibrary.org) | [Example](https://github.com/pallets/flask/tree/1.0.2/examples/tutorial) 
 
 ### [Django](https://www.djangoproject.com/)
-(warning: this framework might be too complicated for beginners)
+(warning: this framework might be too complicated for beginners.)
 Django is a free open-source full-stack Python framework. It tries to include all of the necessary features by default as opposed to offering them as separate libraries. 
 [Docs](https://docs.djangoproject.com/en/2.1/) | [offical tutorial](https://docs.djangoproject.com/en/2.1/intro/tutorial01/) 
 
 ## Frontend
 ### [Bootstrap](https://getbootstrap.com/)
 Build responsive, mobile-first projects on the web with the world's most popular front-end component library.
-
-
-
-
-
