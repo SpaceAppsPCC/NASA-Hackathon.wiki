@@ -61,5 +61,21 @@ Django is a free open-source full-stack Python framework. It tries to include al
 [Docs](https://docs.djangoproject.com/en/2.1/) | [offical tutorial](https://docs.djangoproject.com/en/2.1/intro/tutorial01/) 
 
 ## Frontend
+
 ### [Bootstrap](https://getbootstrap.com/)
 Build responsive, mobile-first projects on the web with the world's most popular front-end component library.
+
+### *VSCode*
+* Official guides for [HTML](https://code.visualstudio.com/docs/languages/html), [CSS](https://code.visualstudio.com/docs/languages/css), and [JS](https://code.visualstudio.com/docs/languages/javascript)
+* Use [Emmet](https://docs.emmet.io/abbreviations/syntax/) for faster coding. [Cheat sheet](https://docs.emmet.io/cheat-sheet/)
+* [VS Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare): tool for collabs
+* [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer): for live previews
+* [Bracket Pair Colorizer](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer)
+
+### JavaScript
+
+* [JavaScript Basics](http://jqfundamentals.com/chapter/javascript-basics)
+* Handling API: [How to Connect to an API with JavaScript](https://www.taniarascia.com/how-to-connect-to-an-api-with-javascript/); [Introduction to web APIs by MDN](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction)
+  
+### jQuery
+* [jQuery Basics](http://jqfundamentals.com/chapter/jquery-basics)
