@@ -38,6 +38,9 @@ BreezoMeter API - Real-time, history and forecast air quality data alongside our
 
 The home of the U.S. Government’s open data
 
+* https://api.nasa.gov/index.html
+
+* https://nasa.github.io/nasawds-site/components/
 
 # Frameworks / Language
 
