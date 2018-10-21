@@ -79,6 +79,7 @@ Build responsive, mobile-first projects on the web with the world's most popular
 
 * [JavaScript Basics](http://jqfundamentals.com/chapter/javascript-basics)
 * Handling API: [How to Connect to an API with JavaScript](https://www.taniarascia.com/how-to-connect-to-an-api-with-javascript/); [Introduction to web APIs by MDN](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction)
+* [Working with JSON](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON)
   
 ### jQuery
 * [jQuery Basics](http://jqfundamentals.com/chapter/jquery-basics)
